@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-labelledby="title desc">
+  <title id="title">Jumanji interactive experience</title>
+  <desc id="desc">An antique-gold J on a deep jungle-green field.</desc>
+  <rect width="64" height="64" rx="8" fill="#10271c"/>
+  <rect x="4" y="4" width="56" height="56" rx="5" fill="none" stroke="#d4b477" stroke-width="2"/>
+  <path d="M24 17h17v22c0 8-5 12-13 12-5 0-9-2-12-5l5-6c2 2 4 3 7 3 3 0 5-1 5-5V25h-9z" fill="#e5bd67"/>
+  <circle cx="49" cy="15" r="3" fill="#d4b477" opacity=".8"/>
+</svg>

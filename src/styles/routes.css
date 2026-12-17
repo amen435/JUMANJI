@@ -1,0 +1,101 @@
+.home-continue {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 16px;
+    padding: 34px 24px 42px;
+    background: #10180f;
+}
+
+.home-continue a {
+    position: relative;
+
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 18px;
+
+    min-width: 245px;
+    min-height: 48px;
+    padding: 17px 27px;
+
+    border: 1px solid #d4b477;
+    background: #d4b477;
+    color: #172318;
+
+    font-family: "DM Sans", sans-serif;
+    font-size: 12px;
+    font-weight: 700;
+    line-height: 1.2;
+    text-align: center;
+    letter-spacing: 2px;
+    text-decoration: none;
+
+    transition:
+        transform 0.25s ease,
+        background-color 0.25s ease;
+}
+
+.home-continue a:nth-child(2) {
+    background: transparent;
+    color: #d4b477;
+}
+
+.home-continue a::before {
+    position: absolute;
+    inset: 4px;
+    border: 1px solid rgba(23, 35, 24, 0.32);
+    content: "";
+    pointer-events: none;
+}
+
+.home-continue a:hover {
+    transform: translateY(-3px);
+    background: #ead29c;
+    color: #172318;
+}
+
+.home-continue a:focus-visible {
+    outline: 2px solid #fff0bd;
+    outline-offset: 5px;
+}
+
+.home-continue a:nth-child(2):hover {
+    background: #d4b477;
+    color: #172318;
+}
+
+.home-continue a:nth-child(2) span {
+    color: #d4b477;
+}
+
+.home-continue a span {
+    color: #5c401b;
+    font-size: 19px;
+    line-height: 1;
+    transition: transform 0.25s ease;
+}
+
+.home-continue a:hover span {
+    transform: translateX(4px);
+}
+
+@media (max-width: 600px) {
+    .home-continue {
+        flex-direction: column;
+        padding: 28px 18px 34px;
+    }
+
+    .home-continue a {
+        width: min(100%, 340px);
+        min-width: 0;
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .home-continue a,
+    .home-continue a span {
+        transition: none;
+    }
+}

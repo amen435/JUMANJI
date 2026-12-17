@@ -1,0 +1,652 @@
+
+.mission-one {
+    position: relative;
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+    overflow: hidden;
+    padding: 100px 8%;
+    background: #10180f;
+    color: white;
+}
+
+.mission-one::after {
+    position: absolute;
+    right: 7%;
+    bottom: 10%;
+    width: min(26vw, 300px);
+    height: min(26vw, 300px);
+    border: 1px solid rgba(212, 180, 119, 0.12);
+    border-radius: 50%;
+    content: "";
+    pointer-events: none;
+}
+
+.mission-background {
+    position: absolute;
+    inset: 0;
+    background:
+        url("/image/backgrounds/jungle-background.jpg")
+        center / cover no-repeat;
+    opacity: 0.5;
+    filter: saturate(0.75) contrast(1.06);
+}
+
+.mission-overlay {
+    position: absolute;
+    inset: 0;
+    background: linear-gradient(
+        90deg,
+        rgba(5, 12, 7, 0.97),
+        rgba(5, 12, 7, 0.78),
+        rgba(5, 12, 7, 0.3)
+    );
+}
+
+.mission-container {
+    position: relative;
+    z-index: 2;
+    width: 100%;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+.mission-progress {
+    display: grid;
+    grid-template-columns: auto 1fr;
+    gap: 0.45rem 1.2rem;
+    width: min(100%, 360px);
+    margin-bottom: 3.5rem;
+}
+
+.mission-progress-title,
+.mission-progress-stage {
+    color: #d4b477;
+    font-size: 10px;
+    font-weight: 700;
+    letter-spacing: 2px;
+    line-height: 1.4;
+}
+
+.mission-progress-stage {
+    color: rgba(245, 240, 223, 0.65);
+    text-align: right;
+}
+
+.mission-progress-track {
+    grid-column: 1 / -1;
+    display: block;
+    width: 100%;
+    height: 2px;
+    overflow: hidden;
+    background: rgba(212, 180, 119, 0.22);
+}
+
+.mission-progress-fill {
+    display: block;
+    height: 100%;
+    background: #d4b477;
+    transition: width 0.35s ease;
+}
+
+.mission-eyebrow {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    color: #d4b477;
+    font-size: 11px;
+    letter-spacing: 4px;
+    margin-bottom: 65px;
+}
+
+.mission-eyebrow span {
+    width: 30px;
+    height: 1px;
+    background: #d4b477;
+}
+
+.mission-content {
+    max-width: 750px;
+}
+
+.mission-number {
+    color: #d4b477;
+    font-size: 12px;
+    letter-spacing: 4px;
+}
+
+.mission-title {
+    font-family: "Cinzel", serif;
+    font-size: clamp(55px, 8vw, 100px);
+    line-height: 1;
+    margin: 20px 0;
+}
+
+.mission-title span {
+    color: #d4b477;
+}
+
+.mission-subtitle {
+    color: #d4b477;
+    font-size: 11px;
+    letter-spacing: 3px;
+    margin-bottom: 30px;
+}
+
+.mission-description {
+    max-width: 600px;
+    color: #dedede;
+    font-size: 16px;
+    line-height: 1.8;
+    margin-bottom: 30px;
+}
+
+.mission-objective {
+    border-left: 2px solid #d4b477;
+    padding-left: 20px;
+    margin-bottom: 35px;
+}
+
+.mission-objective span {
+    color: #d4b477;
+    font-size: 11px;
+    letter-spacing: 3px;
+}
+
+.mission-objective p {
+    color: #dedede;
+    font-size: 15px;
+    line-height: 1.7;
+}
+
+.mission-start {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    border: 1px solid #d4b477;
+    background: #d4b477;
+    color: #10180f;
+    padding: 17px 28px;
+    font-size: 12px;
+    font-weight: 700;
+    letter-spacing: 2px;
+    cursor: pointer;
+    transition:
+        background-color 0.3s ease,
+        color 0.3s ease,
+        transform 0.3s ease;
+}
+
+.mission-start span {
+    margin-left: 15px;
+}
+
+.mission-start:hover {
+    background: transparent;
+    color: #d4b477;
+    transform: translateY(-3px);
+}
+
+.mission-start:focus-visible,
+.path-card:focus-visible,
+.temple-enter:focus-visible,
+.treasure-card:focus-visible,
+.success-continue:focus-visible {
+    outline: 2px solid #fff0bd;
+    outline-offset: 5px;
+}
+
+@media (max-width: 600px) {
+    .mission-one {
+        align-items: flex-start;
+        min-height: calc(100svh - 68px);
+        padding: 86px 7% 60px;
+    }
+
+    .mission-one::after {
+        right: -18vw;
+        bottom: 8%;
+        width: 58vw;
+        height: 58vw;
+    }
+
+    .mission-progress {
+        margin-bottom: 2.8rem;
+    }
+
+    .mission-eyebrow {
+        font-size: 9px;
+        letter-spacing: 2px;
+    }
+
+    .mission-title {
+        font-size: 48px;
+    }
+
+    .mission-description {
+        font-size: 14px;
+    }
+}
+
+
+/* JUNGLE CHALLENGE */
+
+.challenge-screen {
+    width: 100%;
+    max-width: 1050px;
+}
+
+.challenge-eyebrow,
+.success-eyebrow {
+    color: #d4b477;
+    font-size: 11px;
+    letter-spacing: 4px;
+    margin-bottom: 30px;
+}
+
+.challenge-eyebrow span {
+    margin: 0 10px;
+}
+
+.challenge-title,
+.success-title {
+    font-family: "Cinzel", serif;
+    font-size: clamp(48px, 7vw, 85px);
+    line-height: 1.05;
+    margin: 0 0 30px;
+}
+
+.challenge-title span,
+.success-title span {
+    color: #d4b477;
+}
+
+.challenge-clue {
+    max-width: 700px;
+    border-left: 2px solid #d4b477;
+    padding: 5px 0 5px 22px;
+    margin-bottom: 35px;
+}
+
+.challenge-clue span {
+    color: #d4b477;
+    font-size: 11px;
+    letter-spacing: 3px;
+}
+
+.challenge-clue p {
+    color: #eee;
+    font-size: 16px;
+    line-height: 1.8;
+}
+
+.path-instruction {
+    color: #d4b477;
+    font-size: 11px;
+    letter-spacing: 3px;
+    margin-bottom: 18px;
+}
+
+.path-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 18px;
+}
+
+.path-card {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    min-height: 220px;
+    text-align: left;
+    padding: 25px 20px;
+
+    color: #ffffff;
+    background: rgba(15, 25, 16, 0.95);
+    border: 1px solid rgba(212, 180, 119, 0.7);
+
+    opacity: 1;
+    visibility: visible;
+
+    cursor: pointer;
+    transition:
+        transform 0.3s ease,
+        border-color 0.3s ease,
+        background-color 0.3s ease;
+}
+
+.path-card:hover {
+    transform: translateY(-7px);
+    border-color: #d4b477;
+    background: rgba(65, 75, 42, 0.95);
+}
+
+.path-number {
+    color: #d4b477;
+    font-size: 12px;
+    letter-spacing: 2px;
+}
+
+.path-card h2 {
+    font-family: "Cinzel", serif;
+    font-size: 19px;
+    margin: 25px 0 12px;
+}
+
+.path-card p {
+    color: #ccc;
+    font-size: 13px;
+    line-height: 1.6;
+}
+
+.path-arrow {
+    display: inline-block;
+    color: #d4b477;
+    font-size: 10px;
+    letter-spacing: 2px;
+    margin-top: 12px;
+}
+
+.challenge-feedback {
+    color: #e8c68e;
+    font-size: 14px;
+    line-height: 1.6;
+    margin-top: 25px;
+}
+
+/* MISSION SUCCESS */
+
+.mission-success {
+    max-width: 800px;
+}
+
+.success-eyebrow {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+.success-eyebrow span {
+    width: 30px;
+    height: 1px;
+    background: #d4b477;
+}
+
+.success-description {
+    max-width: 600px;
+    color: #dedede;
+    font-size: 16px;
+    line-height: 1.8;
+    margin-bottom: 35px;
+}
+
+.success-continue {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    padding: 17px 28px;
+    border: 1px solid #d4b477;
+    background: #d4b477;
+    color: #10180f;
+    font-size: 12px;
+    font-weight: 700;
+    letter-spacing: 2px;
+    cursor: pointer;
+    transition:
+        background-color 0.3s ease,
+        color 0.3s ease,
+        transform 0.3s ease;
+}
+
+.success-continue:hover {
+    background: transparent;
+    color: #d4b477;
+    transform: translateY(-3px);
+}
+
+.success-continue span {
+    margin-left: 15px;
+}
+
+/* RESPONSIVE */
+
+@media (max-width: 750px) {
+    .path-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .path-card {
+        min-height: 160px;
+    }
+
+    .challenge-title,
+    .success-title {
+        font-size: 48px;
+    }
+
+    .challenge-clue p {
+        font-size: 14px;
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .mission-progress-fill,
+    .mission-start,
+    .path-card,
+    .temple-enter,
+    .treasure-card,
+    .success-continue {
+        transition: none;
+    }
+}
+
+
+/* TEMPLE DISCOVERY */
+
+.temple-screen {
+    max-width: 800px;
+}
+
+.temple-eyebrow,
+.jewel-eyebrow {
+    color: #d4b477;
+    font-size: 11px;
+    letter-spacing: 4px;
+    margin-bottom: 30px;
+}
+
+.temple-eyebrow span {
+    display: inline-block;
+    width: 25px;
+    height: 1px;
+    background: #d4b477;
+    vertical-align: middle;
+    margin: 0 10px;
+}
+
+.temple-title,
+.jewel-title {
+    font-family: "Cinzel", serif;
+    font-size: clamp(48px, 7vw, 85px);
+    line-height: 1.05;
+    margin: 0 0 30px;
+}
+
+.temple-title span,
+.jewel-title span {
+    color: #d4b477;
+}
+
+.temple-description {
+    max-width: 650px;
+    color: #dedede;
+    font-size: 16px;
+    line-height: 1.8;
+    margin-bottom: 30px;
+}
+
+.temple-warning {
+    border-left: 2px solid #d4b477;
+    padding-left: 20px;
+    margin-bottom: 35px;
+}
+
+.temple-warning span,
+.jewel-clue span {
+    color: #d4b477;
+    font-size: 11px;
+    letter-spacing: 3px;
+}
+
+.temple-warning p {
+    color: #eee;
+    font-size: 15px;
+}
+
+.temple-enter {
+    display: inline-flex;
+    align-items: center;
+    padding: 17px 28px;
+    background: #d4b477;
+    color: #10180f;
+    border: 1px solid #d4b477;
+    font-size: 12px;
+    font-weight: 700;
+    letter-spacing: 2px;
+    cursor: pointer;
+    transition:
+        background-color 0.3s ease,
+        color 0.3s ease,
+        transform 0.3s ease;
+}
+
+.temple-enter:hover {
+    background: transparent;
+    color: #d4b477;
+    transform: translateY(-3px);
+}
+
+.temple-enter span {
+    margin-left: 15px;
+}
+
+/* JAGUAR'S EYE DISCOVERY */
+
+.jewel-screen {
+    width: 100%;
+    max-width: 1100px;
+}
+
+.jewel-clue {
+    max-width: 700px;
+    border-left: 2px solid #d4b477;
+    padding: 5px 0 5px 22px;
+    margin-bottom: 30px;
+}
+
+.jewel-clue p {
+    color: #eee;
+    font-size: 16px;
+    line-height: 1.8;
+}
+
+.jewel-instruction {
+    color: #d4b477;
+    font-size: 11px;
+    letter-spacing: 2px;
+    margin-bottom: 20px;
+}
+
+.treasure-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 18px;
+}
+
+.treasure-card {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    min-height: 260px;
+    padding: 25px 20px;
+    text-align: left;
+    color: white;
+    background: rgba(15, 25, 16, 0.95);
+    border: 1px solid rgba(212, 180, 119, 0.6);
+    cursor: pointer;
+    transition:
+        transform 0.3s ease,
+        background-color 0.3s ease,
+        color 0.3s ease,
+        border-color 0.3s ease;
+}
+
+.treasure-card:hover {
+    transform: translateY(-7px);
+    border-color: #d4b477;
+    background: rgba(65, 75, 42, 0.95);
+}
+
+.treasure-number {
+    color: #d4b477;
+    font-size: 12px;
+    letter-spacing: 2px;
+}
+
+.treasure-symbol {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 65px;
+    height: 65px;
+    margin: 20px 0;
+    border: 1px solid rgba(212, 180, 119, 0.6);
+    color: #d4b477;
+    font-size: 35px;
+}
+
+.treasure-card h2 {
+    font-family: "Cinzel", serif;
+    font-size: 17px;
+    margin: 0 0 10px;
+}
+
+.treasure-card p {
+    color: #ccc;
+    font-size: 13px;
+    line-height: 1.6;
+}
+
+.treasure-action {
+    color: #d4b477;
+    font-size: 10px;
+    letter-spacing: 2px;
+    margin-top: auto;
+    padding-top: 18px;
+}
+
+.jewel-feedback {
+    color: #e8c68e;
+    font-size: 14px;
+    margin-top: 25px;
+}
+
+@media (max-width: 750px) {
+    .treasure-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .treasure-card {
+        min-height: 220px;
+    }
+
+    .temple-title,
+    .jewel-title {
+        font-size: 46px;
+    }
+
+    .temple-description,
+    .jewel-clue p {
+        font-size: 14px;
+    }
+}
