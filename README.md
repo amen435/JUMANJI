@@ -54,3 +54,5 @@ The Movie Guide includes promotional artwork and character imagery for context. 
 This is an original fan-made project and is not affiliated with, endorsed by, or produced by Sony Pictures, the filmmakers, actors, or any official Jumanji production team.
 
 AI tools were used during development for debugging learning,accessibility suggestions like photos and details about the movie, documentation support, and design feedback. The project direction, except debugged code i write in my own, designing, user workflow and final submission were handled by me.
+
+AI-generated visual asset: I used Kling AI 4.0 to generate the original cinematic board-opening video but the photos are real photos not generated photos. I then extracted the video into 108 WebP frames and implemented them as an interactive, scroll-controlled animation using React, HTML Canvas, GSAP, and ScrollTrigger. The original footage was AI-generated, while the frame-based rendering, scroll interaction, loading system, and additional visual effects were implemented in my project.
