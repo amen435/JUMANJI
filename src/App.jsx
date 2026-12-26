@@ -8,6 +8,7 @@ import {
     useLocation,
     useNavigate,
 } from "react-router-dom";
+import { Analytics } from "@vercel/analytics/react";
 
 import HeroBoard from "./component/Board/HeroBoard";
 import AvatarSelection from "./component/AvatarSelection/AvatarSelection";
@@ -233,6 +234,7 @@ export default function App() {
             <BrowserRouter>
                 <AppRoutes />
             </BrowserRouter>
+            <Analytics />
         </AudioProvider>
     );
 }
